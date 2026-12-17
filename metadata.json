@@ -1,0 +1,8 @@
+{
+  "name": "Tamarind & Copper — QR Ordering",
+  "description": "Modern restaurant QR WhatsApp ordering platform with live menu management, scannable table QR generator, cart drawer, and WhatsApp or demo checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
